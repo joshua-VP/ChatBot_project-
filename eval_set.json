@@ -1,0 +1,110 @@
+{
+  "description": "Graded eval set for CHRIST Student Helpdesk chatbot. Grounded in CHRIST Handbook 2026-27. Use in evaluate.py to score the 3 models on retrieval hit, faithfulness (must_include), relevance, and latency.",
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is the minimum attendance required to be eligible for the End Semester Examination?",
+      "reference_answer": "A minimum of 85% aggregate attendance is required to be eligible for the End Semester Examination.",
+      "must_include": ["85%", "End Semester", "attendance"],
+      "source": "Assessment and Promotion Policy, p.50 (PDF 56)"
+    },
+    {
+      "id": "q2",
+      "question": "How much attendance do I need to sit for the Mid Semester Examination (MSE)?",
+      "reference_answer": "A minimum of 75% attendance in each course is required to be eligible for the Mid Semester / Trimester Examination.",
+      "must_include": ["75%", "each course"],
+      "source": "Assessment and Promotion Policy, p.50 (PDF 56)"
+    },
+    {
+      "id": "q3",
+      "question": "How are internal attendance marks awarded based on attendance percentage?",
+      "reference_answer": "Attendance marks (out of 5): 95-100% = 5 marks, 90-94% = 4 marks, 85-89% = 3 marks, 80-84% = 2 marks, 76-79% = 1 mark.",
+      "must_include": ["95", "5 marks", "76", "1 mark"],
+      "source": "Assessment and Promotion Policy, p.51 (PDF 57)"
+    },
+    {
+      "id": "q4",
+      "question": "What are the passing requirements for the MSc (AIML) programme?",
+      "reference_answer": "MSc (AIML) is a trimester programme. To pass: minimum 40% aggregate in the CIA of a course, minimum 40% in the ESE/ETE of a course, and a minimum 50% aggregate. The CIA break-up is CIA 1 = 35 marks, CIA 2 = 30 marks, Attendance = 5 marks.",
+      "must_include": ["40%", "CIA", "ESE", "50%"],
+      "source": "Assessment pattern for MCA, MSc (AIML), MSc, p.63 (PDF 69)"
+    },
+    {
+      "id": "q5",
+      "question": "What is the general minimum pass requirement for a PG course (CIA and ESE)?",
+      "reference_answer": "Students must secure a minimum of 40% marks in the ESE of each course and a minimum 40% overall aggregate (CIA + ESE) to pass the course. PG students must additionally secure a minimum 50% semester aggregate.",
+      "must_include": ["40%", "ESE", "50%", "aggregate"],
+      "source": "Assessment and Promotion Policy, p.52 (PDF 58)"
+    },
+    {
+      "id": "q6",
+      "question": "What is the grade and grade point for a score of 85 percent on the 10-point scale (2024 batch onwards)?",
+      "reference_answer": "A score of 80-100% is grade O (Outstanding) with a grade point of 10 on the 10-point scale. (70-79% is A+ with grade point 9.)",
+      "must_include": ["O", "10", "Outstanding"],
+      "source": "Grading Scheme from 2024 batch onwards, p.64 (PDF 70)"
+    },
+    {
+      "id": "q7",
+      "question": "How many books can a postgraduate student borrow and for how long?",
+      "reference_answer": "A postgraduate student can borrow 4 books for a loan period of 14 days. (Undergraduates get 2 books for 14 days.)",
+      "must_include": ["4 books", "14 days"],
+      "source": "Library Services - Borrowing Books, p.15 (PDF 21)"
+    },
+    {
+      "id": "q8",
+      "question": "What is the fine for returning a library book late?",
+      "reference_answer": "A fine of Rs.5 per day is charged for late return of books, paid through smart cards.",
+      "must_include": ["Rs.5", "per day"],
+      "source": "Library Services, p.15 (PDF 21)"
+    },
+    {
+      "id": "q9",
+      "question": "How many times can I renew a library book?",
+      "reference_answer": "A book may be renewed only once, either online or through an SMS.",
+      "must_include": ["once", "renew"],
+      "source": "Library Services, p.15 (PDF 21)"
+    },
+    {
+      "id": "q10",
+      "question": "What are the photocopying rules in the library?",
+      "reference_answer": "Photocopy and scanning are available from 9:30 am to 6:30 pm, with a maximum of 60 pages per book. Full book copying is not permitted.",
+      "must_include": ["60 pages", "Full book"],
+      "source": "Library Facilities, p.15 (PDF 21)"
+    },
+    {
+      "id": "q11",
+      "question": "What is the dress code for students on campus?",
+      "reference_answer": "Prescribed attire is formal trousers and shirts for male students, and salwar kameez with dupatta for female students. T-shirts, low-waist pants, cargo pants, jeans, sleeveless tops and transparent or tight attire are not permitted.",
+      "must_include": ["formal trousers", "salwar kameez", "jeans"],
+      "source": "Regulations - Dress code, p.84 (PDF 90)"
+    },
+    {
+      "id": "q12",
+      "question": "What are the rules about carrying a mobile phone and ID card on campus?",
+      "reference_answer": "Mobile phones must be kept switched off inside classrooms, the library and University offices. The ID card must be worn and visibly displayed at all times on campus; it is non-transferable and entry may be denied for non-compliance.",
+      "must_include": ["switched off", "ID card", "all times"],
+      "source": "Regulations, p.84 (PDF 90)"
+    },
+    {
+      "id": "q13",
+      "question": "How many repeat chances do I get for the MSE in a 2-year programme, and is there a penalty?",
+      "reference_answer": "A 2-year programme gets 1 repeat chance (4/5-year programmes get 3, 3-year programmes get 2). A 15% reduction in weightage applies for each repeat course MSE. The MSE is two hours long.",
+      "must_include": ["2-year", "1 chance", "15%"],
+      "source": "Assessment and Promotion Policy, p.51 (PDF 57)"
+    },
+    {
+      "id": "q14",
+      "question": "Does applying for a fee concession guarantee that I will get it?",
+      "reference_answer": "No. Submitting an application does not guarantee concession; students must be prepared to pay the full fee by the due date if the application is rejected. Queries go to scholarship.support@christuniversity.in.",
+      "must_include": ["does not guarantee", "full fee"],
+      "source": "Fee Concession and Scholarships, p.77 (PDF 83)"
+    },
+    {
+      "id": "q15",
+      "question": "What support is available for students with special needs?",
+      "reference_answer": "Need-based fee concessions, academic coaching facilitation, and a barrier-free campus with lifts, ramps and accessible facilities are available for students with special needs.",
+      "must_include": ["fee concession", "barrier-free"],
+      "source": "Policy on Students with Special Needs, p.83 (PDF 89)"
+    }
+  ]
+}

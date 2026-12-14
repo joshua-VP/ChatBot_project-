@@ -1,0 +1,4 @@
+model,vendor,retrieval_hit,keyword_recall,faithfulness,relevance,refusal_acc,wrong_refusals,avg_latency_ms,p95_latency_ms,avg_tokens_per_s,avg_completion_tokens,quality,rank
+phi3.5,Microsoft,1.0,0.844,0.967,0.757,1.0,0,18566,26524,29.8,160,0.867,1
+mistral:7b,Mistral AI,1.0,0.817,0.939,0.746,1.0,0,32649,42584,13.2,98,0.844,2
+llama3.2:3b,Meta,1.0,0.772,0.964,0.64,1.0,0,8911,11785,35.8,61,0.809,3

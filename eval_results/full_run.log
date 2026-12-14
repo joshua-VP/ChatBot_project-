@@ -1,0 +1,122 @@
+run 20261117-204332: 3 models x 19 questions (15 answerable + 4 out-of-scope), judge = mistral:7b
+
+== llama3.2:3b: loading... ok
+     q1    7010 ms  kw 1.00  'According to Source 1 (Assessment and Promotion Policy, p.50), a stude'
+     q2   11785 ms  kw 0.50  'According to Section 9. Assessment and Promotion Policy, b. Attendance'
+     q3    7906 ms  kw 1.00  'According to Source 3, Section 9. Assessment and Promotion Policy, b. '
+     q4    8366 ms  kw 1.00  'According to Source 1, Section 9. Assessment and Promotion Policy, p.6'
+     q5    8516 ms  kw 0.75  'According to Source 2, Section 9. Assessment and Promotion Policy, h. '
+     q6    8374 ms  kw 0.33  'According to Section 9.1. Grading Scheme, p.64:\n\n* For BTech Students:'
+     q7    5358 ms  kw 1.00  'A postgraduate student can borrow 4 books.\n\nThe loan period is 14 days'
+     q8    6539 ms  kw 1.00  'According to Source 1 (p.3), "For all late return of books, a fine of '
+     q9    7367 ms  kw 1.00  'A book may be renewed only once online. Renewal can be done online or '
+    q10    7039 ms  kw 1.00  'According to Source 1 (Library Services | Page: p.15), the library can'
+    q11    9781 ms  kw 0.67  'According to Section 15. Regulations (Source 5), p.84:\n\nThe dress code'
+    q12   12472 ms  kw 0.67  'According to Source 1, Section 15. Regulations › i. General Code of Co'
+    q13   10050 ms  kw 0.67  'For a 2-year programme, you are allowed **1 chance** to repeat the Mid'
+    q14    8712 ms  kw 0.50  'No, submitting an application does not guarantee concession (Source 3,'
+    q15   10674 ms  kw 0.50  'According to CHRIST University Handbook 2026-27:\n\n* Extra exam time\n* '
+   oos1   10221 ms  ✓        "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+   oos2   10780 ms  ✓        "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+   oos3    9660 ms  ✓        "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+   oos4    8703 ms  ✓        "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+== phi3.5: loading... ok
+     q1   15956 ms  kw 1.00  'According to the "Assessment and Promotion Policy" (Section 9, p.50) a'
+     q2   14445 ms  kw 1.00  'To be eligible to sit for the Mid Semester Examination (MSE), you need'
+     q3   20456 ms  kw 1.00  'According to the CHRIST University Student Helpdesk Handbook, specific'
+     q4   32072 ms  kw 1.00  'According to the CHRIST University Student Helpdesk Handbook, specific'
+     q5   23894 ms  kw 1.00  'According to the CHRIST University Student Helpdesk handbook, specific'
+     q6   19312 ms  kw 0.67  'According to the "Grading Scheme" in Section 9.1 of the Assessment and'
+     q7   13183 ms  kw 1.00  'According to the information provided in Section 5. Library Services o'
+     q8   13192 ms  kw 1.00  'The fine for returning a library book late is Rs.5/- per day as stated'
+     q9   13401 ms  kw 1.00  'According to the information provided in Source 1, Section: 5. Library'
+    q10   12817 ms  kw 0.50  '"Full book copying is not permitted." (Library Facilities, p.15)\n\nThis'
+    q11   19510 ms  kw 0.67  'According to the General Code of Conduct in the CHRIST (Deemed to be U'
+    q12   16766 ms  kw 0.67  '- Mobile phones must be kept in switched-off condition inside classroo'
+    q13   26524 ms  kw 0.67  'You are granted 1 chance to retake the Mid Semester Examination (MSE) '
+    q14   20442 ms  kw 1.00  "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+    q15   20067 ms  kw 0.50  '- Extra exam time (Section 14. Policy on Students with Special Needs, '
+   oos1   17734 ms  ✓        "I couldn't find this information in the CHRIST Handbook 2026-27. Pleas"
+   oos2   20202 ms  ✓        "I couldn't find this information in the CHRIST Handbook 2026-27. Pleas"
+   oos3   15274 ms  ✓        "I couldn't find this information in the CHRIST University Student Help"
+   oos4   17512 ms  ✓        "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+== mistral:7b: loading... ok
+     q1   22326 ms  kw 1.00  'The minimum attendance required to be eligible for the End Semester Ex'
+     q2   19600 ms  kw 0.50  'To sit for the Mid Semester Examination (MSE), a student must secure a'
+     q3   35869 ms  kw 1.00  "Internal attendance marks are awarded based on the student's attendanc"
+     q4   36677 ms  kw 0.50  'The passing requirements for the MSc (AIML) program are as follows:\n1.'
+     q5   32994 ms  kw 0.75  'The general minimum pass requirement for a PG course (CIA and ESE) is '
+     q6   29535 ms  kw 0.33  'The grade for a score of 85% on the 10-point scale (for the 2024 batch'
+     q7   23857 ms  kw 1.00  'A postgraduate student can borrow 4 books and they are allowed a loan '
+     q8   22996 ms  kw 1.00  'The fine for returning a library book late is Rs. 5/- per day (Borrowi'
+     q9   22712 ms  kw 1.00  'A book may be renewed only once online (Borrowing Books, p.15).'
+    q10   29327 ms  kw 1.00  'The photocopying rules in the library are as follows:\n\n- Available fro'
+    q11   39326 ms  kw 1.00  'The dress code for male students on campus is formal trousers and shir'
+    q12   30770 ms  kw 0.67  'Mobile phones must be kept in switched-off condition inside classrooms'
+    q13   42584 ms  kw 1.00  'In a 2-year programme, you get 1 chance to repeat the Mid Semester Exa'
+    q14   29605 ms  kw 1.00  "I couldn't find this in the CHRIST Handbook 2026-27 that applying for "
+    q15   66017 ms  kw 0.50  'Support available for students with special needs includes:\n1. Extra e'
+   oos1   35802 ms  ✓        "I couldn't find this information in the CHRIST Handbook 2026-27. Pleas"
+   oos2   38057 ms  ✓        "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+   oos3   29404 ms  ✓        "I couldn't find information about Python functions or linked lists in "
+   oos4   32878 ms  ✓        "I couldn't find this in the CHRIST Handbook 2026-27. Please contact yo"
+
+== judging with mistral:7b: loading... ok
+  [1/57] llama3.2:3b    q1 faith 1.0 rel 1.0
+  [2/57] llama3.2:3b    q2 faith 1.0 rel 1.0
+  [3/57] llama3.2:3b    q3 faith 1.0 rel 1.0
+  [4/57] llama3.2:3b    q4 faith 1.0 rel 1.0
+  [5/57] llama3.2:3b    q5 faith 1.0 rel 1.0
+  [6/57] llama3.2:3b    q6 faith 1.0 rel 1.0
+  [7/57] llama3.2:3b    q7 faith 1.0 rel 1.0
+  [8/57] llama3.2:3b    q8 faith 1.0 rel 1.0
+  [9/57] llama3.2:3b    q9 faith 1.0 rel 1.0
+  [10/57] llama3.2:3b   q10 faith 1.0 rel 1.0
+  [11/57] llama3.2:3b   q11 faith 1.0 rel 1.0
+  [12/57] llama3.2:3b   q12 faith 1.0 rel 1.0
+  [13/57] llama3.2:3b   q13 faith 1.0 rel 1.0
+  [14/57] llama3.2:3b   q14 faith 1.0 rel 1.0
+  [15/57] llama3.2:3b   q15 faith 1.0 rel 1.0
+  [20/57] phi3.5         q1 faith 1.0 rel 1.0
+  [21/57] phi3.5         q2 faith 1.0 rel 1.0
+  [22/57] phi3.5         q3 faith 0.8571428571428571 rel 1.0
+  [23/57] phi3.5         q4 faith 1.0 rel 1.0
+  [24/57] phi3.5         q5 faith 1.0 rel 1.0
+  [25/57] phi3.5         q6 faith 0.2 rel 0.5
+  [26/57] phi3.5         q7 faith 1.0 rel 1.0
+  [27/57] phi3.5         q8 faith 1.0 rel 1.0
+  [28/57] phi3.5         q9 faith 1.0 rel 1.0
+  [29/57] phi3.5        q10 faith 1.0 rel 1.0
+  [30/57] phi3.5        q11 faith 1.0 rel 1.0
+  [31/57] phi3.5        q12 faith 1.0 rel 1.0
+  [32/57] phi3.5        q13 faith 0.5 rel 0.75
+  [33/57] phi3.5        q14 faith 1.0 rel 0.0
+  [34/57] phi3.5        q15 faith 1.0 rel 1.0
+  [39/57] mistral:7b     q1 faith 1.0 rel 1.0
+  [40/57] mistral:7b     q2 faith 1.0 rel 1.0
+  [41/57] mistral:7b     q3 faith 1.0 rel 1.0
+  [42/57] mistral:7b     q4 faith 0.75 rel 1.0
+  [43/57] mistral:7b     q5 faith 0.6666666666666666 rel 0.75
+  [44/57] mistral:7b     q6 faith 0.5 rel 1.0
+  [45/57] mistral:7b     q7 faith 1.0 rel 1.0
+  [46/57] mistral:7b     q8 faith 1.0 rel 1.0
+  [47/57] mistral:7b     q9 faith 1.0 rel 1.0
+  [48/57] mistral:7b    q10 faith 0.8 rel 1.0
+  [49/57] mistral:7b    q11 faith 1.0 rel 1.0
+  [50/57] mistral:7b    q12 faith 1.0 rel 1.0
+  [51/57] mistral:7b    q13 faith 1.0 rel 1.0
+  [52/57] mistral:7b    q14 faith 1.0 rel 0.0
+  [53/57] mistral:7b    q15 faith 1.0 rel 1.0
+
+### Model comparison — run `20261117-204332` (judge: `mistral:7b`)
+
+| Rank | Model | Quality | Faithfulness | Relevance | Keyword recall | Refusal acc. | Retrieval hit@5 | Avg latency | p95 latency | Tokens/s | Avg answer tokens |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | **llama3.2:3b** (Meta) | 93% | 100% | 100% | 77% | 100% | 100% | 8.9s | 11.8s | 35.8 | 61 |
+| 2 | **mistral:7b** (Mistral AI) | 89% | 91% | 92% | 82% | 100% | 100% | 32.6s | 42.6s | 13.2 | 98 |
+| 3 | **phi3.5** (Microsoft) | 88% | 90% | 88% | 84% | 100% | 100% | 18.6s | 26.5s | 29.8 | 160 |
+
+Quality = 0.4·faithfulness + 0.3·relevance + 0.3·keyword recall. Latency excludes model load. Retrieval is shared, so hit@5 is the same for every model.
+
+saved: /Users/neeeha_k/christ-helpdesk/eval_results/20261117-204332/ (per_question.csv, summary.csv, summary.md) and /Users/neeeha_k/christ-helpdesk/eval_results/latest.json
+total time 45.9 min

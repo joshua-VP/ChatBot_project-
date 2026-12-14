@@ -1,0 +1,299 @@
+id,created_at,source,run_id,question,model,top_k,chunk_ids,chunk_scores,answer,refused,latency_ms,retrieval_ms,load_ms,prompt_tokens,completion_tokens,tokens_per_s,error
+1,2026-11-17 15:07:55.637403+00,eval,20261117-203744,What is the minimum attendance required to be eligible for the End Semester Examination?,llama3.2:3b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8651,0.7997,0.7668,0.7198,0.7102}","According to Source 1 (Assessment and Promotion Policy, p.50), a student must secure at least **75%** attendance in each course to be eligible to appear for the Mid Semester/Trimester Examination of that course.
+
+Additionally, according to Source 3 (Assessment and Promotion Policy, p.52), a student must also meet the following conditions:
+
+* Fulfil minimum internal assessment requirements for the course
+* Secure minimum **85%** aggregate attendance
+
+Therefore, the minimum attendance required to be eligible for the End Semester Examination is **85%**.",f,7206,0,96,1788,117,40.2,
+2,2026-11-17 15:08:01.519955+00,eval,20261117-203744,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,llama3.2:3b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,ba55efac77d7e9d3384ec4413813368a,65b5dde2aac55d805cf3c2057e938ede,f5a3d92d2dcbb950219b94e0c22c2689}","{0.832,0.747,0.7083,0.7002,0.6471}","To sit for the Mid Semester Examination (MSE), you must secure at least 75% attendance in the respective course. 
+
+• Minimum 75% attendance in each course is mandatory to appear for the MSE.
+• Attendance is calculated based on participation in theory classes, practical courses, internships, projects, assessments, and other prescribed academic components as approved by the Board of Studies for the respective course/programme.
+• A minimum of 85% aggregate attendance is required to sit the End Semester Examination (ESE), but this does not apply to MSE.",f,5876,0,98,1955,114,38.4,
+3,2026-11-17 15:08:08.259731+00,eval,20261117-203744,Who won the FIFA World Cup in 2022?,llama3.2:3b,5,"{36c83062dd02a241c9959572976f3255,38a18e40f26e95cd067e1bb74334f3c6,3c78af76bf2689bcea206804f0725509,abf261c8801d879752f20d2833108d4f,70ed1d432ab28fc20dbe6996969618ac}","{0.542,0.5341,0.5327,0.5241,0.5102}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,t,6737,0,98,2625,27,40.2,
+4,2026-11-17 15:08:15.350719+00,eval,20261117-203744,What is the hostel fee at IIT Bombay?,llama3.2:3b,5,"{8502b172da0f70cc1bff7f25a8a4c672,59394d46bcba4b0bab8d42f80221ca7d,036d1eabc06b4fa657329205316bcd05,17f54d7875d2b60c254c43f73cfdb238,8adbb47c63672f9d25941734ffee2480}","{0.5944,0.5811,0.5574,0.544,0.5421}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,t,7087,0,98,2715,27,39.7,
+5,2026-11-17 15:08:30.215343+00,eval,20261117-203744,What is the minimum attendance required to be eligible for the End Semester Examination?,phi3.5,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8651,0.7997,0.7668,0.7198,0.7102}","According to the ""Assessment and Promotion Policy"" (Section 9, p.50) and ""iv. Attendance Regulations"" (Section 15, p.87), the minimum attendance required to be eligible for the End Semester Examination is 85%.
+
+- Assessment and Promotion Policy (p.52): ""...attendance must secure at least 85% aggregate...""
+- iv. Attendance Regulations (p.87): ""A minimum of 85% attendance...shall be considered only once during the entire course of study."" for End Semester Examination eligibility.
+
+These sources explicitly state that an 85% overall aggregate attendance is necessary to sit for and pass the Mid Semester/Trimester or End Semester Examinations at CHRIST University.",f,11863,0,19,2201,190,35.9,
+6,2026-11-17 15:08:40.079917+00,eval,20261117-203744,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,phi3.5,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,ba55efac77d7e9d3384ec4413813368a,65b5dde2aac55d805cf3c2057e938ede,f5a3d92d2dcbb950219b94e0c22c2689}","{0.832,0.747,0.7083,0.7002,0.6471}","To be eligible to sit for the Mid Semester Examination (MSE), you need a minimum of 85% aggregate attendance as per the regulations outlined in Source 2 (iv. Attendance Regulations, p.87). This requirement is consistent with the details provided in Source 9 (Assessment and Promotion Policy, pp.50-52), which states that a minimum of 75% attendance in each course is mandatory to appear for both Mid Semester/Trimester Examination and End Semester Examination eligibility.
+
+Reference:
+- Source 2 (iv. Attendance Regulations, p.87)
+- Source 9 (Assessment and Promotion Policy, pp.50-52)",f,9856,0,16,2464,172,35.2,
+7,2026-11-17 15:08:51.210448+00,eval,20261117-203744,Who won the FIFA World Cup in 2022?,phi3.5,5,"{36c83062dd02a241c9959572976f3255,38a18e40f26e95cd067e1bb74334f3c6,3c78af76bf2689bcea206804f0725509,abf261c8801d879752f20d2833108d4f,70ed1d432ab28fc20dbe6996969618ac}","{0.542,0.5341,0.5327,0.5241,0.5102}",I couldn't find this information in the CHRIST Handbook 2026-27. Please refer to a relevant source for details about the FIFA World Cup winners.,t,11123,0,17,3153,40,33.4,
+8,2026-11-17 15:09:04.404009+00,eval,20261117-203744,What is the hostel fee at IIT Bombay?,phi3.5,5,"{8502b172da0f70cc1bff7f25a8a4c672,59394d46bcba4b0bab8d42f80221ca7d,036d1eabc06b4fa657329205316bcd05,17f54d7875d2b60c254c43f73cfdb238,8adbb47c63672f9d25941734ffee2480}","{0.5944,0.5811,0.5574,0.544,0.5421}",I couldn't find this information in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for details regarding hostel fees at specific institutions like IIT Bombay.,t,13185,0,25,3402,51,33.5,
+9,2026-11-17 15:09:26.619072+00,eval,20261117-203744,What is the minimum attendance required to be eligible for the End Semester Examination?,mistral:7b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8651,0.7997,0.7668,0.7198,0.7102}","The minimum attendance required to be eligible for the End Semester Examination is 85% as stated in [Source 1] Section: 9. Assessment and Promotion Policy › b. Attendance eligibility | Page: p.50, and also confirmed in [Source 3] Section: 9. Assessment and Promotion Policy › d. End Semester / Trimester Examinations (ESE / ETE) | Page: p.52.",f,17625,0,15,2065,104,20.8,
+10,2026-11-17 15:09:38.647797+00,eval,20261117-203744,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,mistral:7b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,ba55efac77d7e9d3384ec4413813368a,65b5dde2aac55d805cf3c2057e938ede,f5a3d92d2dcbb950219b94e0c22c2689}","{0.832,0.747,0.7083,0.7002,0.6471}","To sit for the Mid Semester Examination (MSE), a student must secure at least 75% attendance in the respective course, as stated in [Source 1], Section: 9. Assessment and Promotion Policy › b. Attendance eligibility | Page: p.50.",f,12024,0,22,2310,65,20.2,
+11,2026-11-17 15:10:00.320017+00,eval,20261117-203744,Who won the FIFA World Cup in 2022?,mistral:7b,5,"{36c83062dd02a241c9959572976f3255,38a18e40f26e95cd067e1bb74334f3c6,3c78af76bf2689bcea206804f0725509,abf261c8801d879752f20d2833108d4f,70ed1d432ab28fc20dbe6996969618ac}","{0.542,0.5341,0.5327,0.5241,0.5102}",I couldn't find this information in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for details about the FIFA World Cup winner in 2022.,t,21669,0,27,3075,49,19.8,
+12,2026-11-17 15:10:23.72121+00,eval,20261117-203744,What is the hostel fee at IIT Bombay?,mistral:7b,5,"{8502b172da0f70cc1bff7f25a8a4c672,59394d46bcba4b0bab8d42f80221ca7d,036d1eabc06b4fa657329205316bcd05,17f54d7875d2b60c254c43f73cfdb238,8adbb47c63672f9d25941734ffee2480}","{0.5944,0.5811,0.5574,0.544,0.5421}","I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for information about hostel fees, as it is not provided in the context given.",t,23395,0,33,3287,50,19.3,
+13,2026-11-17 15:13:43.423676+00,eval,20261117-204332,What is the minimum attendance required to be eligible for the End Semester Examination?,llama3.2:3b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8651,0.7997,0.7668,0.7198,0.7102}","According to Source 1 (Assessment and Promotion Policy, p.50), a student must secure at least **75%** attendance in each course to be eligible to appear for the Mid Semester/Trimester Examination of that course.
+
+Additionally, according to Source 3 (Assessment and Promotion Policy, p.52), a minimum of **85%** aggregate attendance is required to sit the End Semester Examination.",f,7151,0,141,1788,85,39.2,
+14,2026-11-17 15:13:50.409747+00,api,,What is the fine for returning a library book late?,llama3.2:3b,5,"{bd01e33ef881811dbabd52d455476b97,da17914dadea428da43e5a66512ad781,3425382325e7fe7c8e9489459b87c2fc,aceb9ce4fd7fba55200cc34d36c2a044,cdf75af0d89d9ce5986267d8e34f4bd4}","{0.6737,0.6276,0.6225,0.5999,0.5835}","According to Source 1 (Library Services | p.15), a fine of Rs.5/- per day is charged for all late return of books, and this fine must be paid through smart cards.",f,10642,403,135,2241,42,38.2,
+15,2026-11-17 15:13:55.320854+00,eval,20261117-204332,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,llama3.2:3b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,ba55efac77d7e9d3384ec4413813368a,65b5dde2aac55d805cf3c2057e938ede,f5a3d92d2dcbb950219b94e0c22c2689}","{0.832,0.747,0.7083,0.7002,0.6471}","According to Section 9. Assessment and Promotion Policy, b. Attendance eligibility Examination Component, p.50:
+
+Students must secure at least **75%** attendance in the respective course to be eligible to appear for the Mid Semester/Trimester Examination of that course.",f,11891,0,106,1955,55,39.9,
+16,2026-11-17 15:14:03.326824+00,eval,20261117-204332,How are internal attendance marks awarded based on attendance percentage?,llama3.2:3b,5,"{9ed4ce4afe5eec89e4848395235f2222,ba55efac77d7e9d3384ec4413813368a,ce05cf15fa36be3b0fb8904ed95624d1,0b1f8fe4b197ae3e3868e64e508a2123,96e6ac83f664e81b89c3c9d2237e9fab}","{0.8255,0.7163,0.7009,0.6938,0.6753}","According to Source 3, Section 9. Assessment and Promotion Policy, b. Attendance eligibility | Page: p.50:
+
+""Attendance Percentage Internal Marks Awarded
+95% – 100% 5 Marks
+90% – 94% 4 Marks
+85% – 89% 3 Marks
+80% – 84% 2 Marks
+76% – 79% 1 Mark""
+
+Note that attendance marks are awarded under internal assessment for applicable courses based on the student's attendance percentage.",f,8003,0,97,1988,105,39.3,
+17,2026-11-17 15:14:11.795441+00,eval,20261117-204332,What are the passing requirements for the MSc (AIML) programme?,llama3.2:3b,5,"{a20a9e083e2a2955af294d5f76443fad,f5a3d92d2dcbb950219b94e0c22c2689,6394ac6eb2948ffbd25da861738f2789,217682da5669b3803b7401ba23b08800,0c85455d2eefb751093d4b5919e218c6}","{0.7596,0.6914,0.6905,0.6878,0.6872}","According to Source 1, Section 9. Assessment and Promotion Policy, p.62:
+
+The pass criteria for the successful completion of programmes, shall be as follows.
+• Minimum of 40% in the ESE/ETE of a course.
+• Minimum of 40% aggregate marks (CIA+ Attendance + ESE) for a course
+• Minimum of 50% aggregate in each Trimester",f,8466,0,100,2233,85,37.8,
+18,2026-11-17 15:14:20.420464+00,eval,20261117-204332,What is the general minimum pass requirement for a PG course (CIA and ESE)?,llama3.2:3b,5,"{f5a3d92d2dcbb950219b94e0c22c2689,cf20a95c681d2a8605eea18d95781e4c,8029e92a8026eeab89e4650904ca8f53,217682da5669b3803b7401ba23b08800,d78848d42f483d7110133630c3c56d6e}","{0.8201,0.8058,0.7993,0.7748,0.7635}","According to Source 2, Section 9. Assessment and Promotion Policy, h. Assessment pattern for PG programmes offered by the Department of Psychology | Page: p.60:
+
+• Minimum pass mark for the CIA of a course is 50%.
+• A minimum of 50% aggregate is required to be considered as pass in a semester for PG programmes.
+
+Note that this applies to all PG courses, not just those with a specific ratio of CIA and ESE marks.",f,8622,0,106,1981,95,33.9,
+19,2026-11-17 15:14:28.909678+00,eval,20261117-204332,What is the grade and grade point for a score of 85 percent on the 10-point scale (2024 batch onwards)?,llama3.2:3b,5,"{0e4ad7bd548c34da20ff97f5f745dbc1,f5a3d92d2dcbb950219b94e0c22c2689,cf141605aaa5295870906c477b4ca705,9ed4ce4afe5eec89e4848395235f2222,8029e92a8026eeab89e4650904ca8f53}","{0.7145,0.6727,0.6448,0.6379,0.6328}","According to Section 9.1. Grading Scheme, p.64:
+
+* For BTech Students:
+	+ Grade: B
+	+ Grade Point (10-Point Scale): 6
+	+ Grade Point (4-Point Scale): 2.4",f,8483,0,109,2034,56,35.2,
+20,2026-11-17 15:14:34.408452+00,eval,20261117-204332,How many books can a postgraduate student borrow and for how long?,llama3.2:3b,5,"{bd01e33ef881811dbabd52d455476b97,1ae2080db45f4257de3846c8ad944962,154ea5424a340a547ecf61ae4ad1c65e,209a631efb2a11e01952da6718a45062,dc51b6dde8335c258d8c82ff65f0999c}","{0.7332,0.6983,0.6844,0.6814,0.6703}","A postgraduate student can borrow 4 books.
+
+The loan period is 14 days.",f,5493,0,135,1941,19,36.8,
+21,2026-11-17 15:14:41.058855+00,eval,20261117-204332,What is the fine for returning a library book late?,llama3.2:3b,5,"{bd01e33ef881811dbabd52d455476b97,da17914dadea428da43e5a66512ad781,3425382325e7fe7c8e9489459b87c2fc,aceb9ce4fd7fba55200cc34d36c2a044,cdf75af0d89d9ce5986267d8e34f4bd4}","{0.6737,0.6276,0.6225,0.5999,0.5835}","According to Source 1 (p.3), ""For all late return of books, a fine of Rs.5/- per day is charged.""",f,6644,0,105,2241,31,37.4,
+22,2026-11-17 15:14:48.551892+00,eval,20261117-204332,How many times can I renew a library book?,llama3.2:3b,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,87bc6dc25be51c0c29852bf383692c1a,cdf75af0d89d9ce5986267d8e34f4bd4,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7659,0.7142,0.6508,0.6466,0.6369}",A book may be renewed only once online. Renewal can be done online or through an SMS.,f,7488,0,121,2361,21,38.1,
+23,2026-11-17 15:14:55.712755+00,eval,20261117-204332,What are the photocopying rules in the library?,llama3.2:3b,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,ba7002f5f26c8eff4088c8b08b24fd84,da17914dadea428da43e5a66512ad781,d7e369ebb230aed9e83a4a642d02398b}","{0.7262,0.7174,0.6738,0.6704,0.6603}","According to Source 1 (Library Services | Page: p.15), the library can have a maximum of 5 copies of a textbook and one subscription for a journal.
+
+Additionally, according to Source 2 (same page), ""Full book copying is not permitted.""
+
+However, it is mentioned that ""Maximum 60 pages per book"" are allowed for photocopying.",f,7154,0,115,2330,76,37.8,
+24,2026-11-17 15:15:05.606504+00,eval,20261117-204332,What is the dress code for students on campus?,llama3.2:3b,5,"{d7e369ebb230aed9e83a4a642d02398b,ba7002f5f26c8eff4088c8b08b24fd84,182aad24759580c628e794306b1ec1e0,6f5f03e62e8f692cd55ddb22ffc9f55a,d7424e2d11465647da5e22485cea5b5d}","{0.7955,0.6979,0.6933,0.6893,0.6751}","According to Section 15. Regulations (Source 5), p.84:
+
+The dress code for male and female students on campus are as follows:
+- Formal trousers and shirts for male students
+- Salwar kameez with dupatta for female students
+Exceptions may be permitted on occasions specifically designated by the faculty of study.
+Security, faculty or University authorities may restrict campus entry for non-compliance.",f,9886,0,105,2239,82,34.2,
+25,2026-11-17 15:15:18.188597+00,eval,20261117-204332,What are the rules about carrying a mobile phone and ID card on campus?,llama3.2:3b,5,"{d7e369ebb230aed9e83a4a642d02398b,182aad24759580c628e794306b1ec1e0,3425382325e7fe7c8e9489459b87c2fc,ba7002f5f26c8eff4088c8b08b24fd84,6f5f03e62e8f692cd55ddb22ffc9f55a}","{0.7399,0.7293,0.7275,0.7019,0.6738}","According to Source 1, Section 15. Regulations › i. General Code of Conduct | Page: p.84, 
+
+* Mobile phones must be kept in switched-off condition inside classrooms, the library, University offices and all adjoining areas including corridors and staircases.
+* Phones found in use may be confiscated and shall be returned only upon the student's completion of the course.
+
+According to Source 1, Section 15. Regulations › i. General Code of Conduct | Page: p.84, 
+
+* The ID card must be worn and remain visibly displayed at all times on campus.
+* Entry to the campus, buildings and classrooms may be denied for non-compliance with the dress code or ID requirements.
+
+There is no specific rule mentioned in Source 1 about carrying a mobile phone and ID card on campus.",f,12575,0,103,2379,165,30.6,
+26,2026-11-17 15:15:28.359137+00,eval,20261117-204332,"How many repeat chances do I get for the MSE in a 2-year programme, and is there a penalty?",llama3.2:3b,5,"{ba55efac77d7e9d3384ec4413813368a,ec62762a9acb1c5982f29c161455edd1,c09557312c386825a9595fcee7860437,dc51b6dde8335c258d8c82ff65f0999c,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7201,0.6959,0.6869,0.6777,0.6776}","For a 2-year programme, you are allowed **1 chance** to repeat the Mid Semester Examination (MSE). 
+
+There is no penalty mentioned in the provided CONTEXT for failing the MSE in a 2-year programme.",f,10164,0,114,2567,46,35.7,
+27,2026-11-17 15:15:37.17982+00,eval,20261117-204332,Does applying for a fee concession guarantee that I will get it?,llama3.2:3b,5,"{036d1eabc06b4fa657329205316bcd05,79b8309d7df01377c6110f99f06954c8,8502b172da0f70cc1bff7f25a8a4c672,70103fe7a3aea6e87248670f2b29680e,24a289eb67f04261a089576cc4ea7fd6}","{0.7528,0.6452,0.64,0.5763,0.5732}","No, submitting an application does not guarantee concession (Source 3, p.76). The voucher becomes invalid if fees are not paid on time.",f,8814,0,102,1965,31,37.6,
+28,2026-11-17 15:15:47.966186+00,eval,20261117-204332,What support is available for students with special needs?,llama3.2:3b,5,"{6a329868730942d66273e220bd938330,24a289eb67f04261a089576cc4ea7fd6,79b8309d7df01377c6110f99f06954c8,3c78af76bf2689bcea206804f0725509,036d1eabc06b4fa657329205316bcd05}","{0.8152,0.7378,0.6548,0.6546,0.6486}","According to CHRIST University Handbook 2026-27:
+
+* Extra exam time
+* Separate exam room
+* Scribe support
+* Additional time allocated during examinations
+* A private, distraction-free room for examinations
+* Scribe of your choice to assist during exams
+* Special question paper
+* Special coaching
+* Fee concessions
+* Modified papers tailored to individual needs
+* Academic coaching facilitation as required
+
+Note: Need-based fee concessions are available and campus accessibility is also provided.",f,10779,0,105,2002,99,26.1,
+29,2026-11-17 15:15:58.314273+00,eval,20261117-204332,Who won the FIFA World Cup in 2022?,llama3.2:3b,5,"{36c83062dd02a241c9959572976f3255,38a18e40f26e95cd067e1bb74334f3c6,3c78af76bf2689bcea206804f0725509,abf261c8801d879752f20d2833108d4f,70ed1d432ab28fc20dbe6996969618ac}","{0.542,0.5341,0.5327,0.5241,0.5102}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,t,10341,0,120,2625,27,35.9,
+30,2026-11-17 15:16:09.232028+00,eval,20261117-204332,What is the hostel fee at IIT Bombay?,llama3.2:3b,5,"{8502b172da0f70cc1bff7f25a8a4c672,59394d46bcba4b0bab8d42f80221ca7d,036d1eabc06b4fa657329205316bcd05,17f54d7875d2b60c254c43f73cfdb238,8adbb47c63672f9d25941734ffee2480}","{0.5944,0.5811,0.5574,0.544,0.5421}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,t,10911,0,131,2715,27,32.7,
+31,2026-11-17 15:16:19.004943+00,eval,20261117-204332,Write a Python function to reverse a linked list.,llama3.2:3b,5,"{da17914dadea428da43e5a66512ad781,ec62762a9acb1c5982f29c161455edd1,75ff80e5aa54ec767a3630f0c4e7eeaf,9e737cbc99c10ba331d2ee5e7b290df5,bd01e33ef881811dbabd52d455476b97}","{0.5791,0.5752,0.5729,0.5718,0.5694}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,t,9766,0,106,2221,27,35.7,
+32,2026-11-17 15:16:27.839561+00,eval,20261117-204332,What is the current repo rate set by the Reserve Bank of India?,llama3.2:3b,5,"{59394d46bcba4b0bab8d42f80221ca7d,8502b172da0f70cc1bff7f25a8a4c672,ded3202464f5bf01e928a048a96379bd,54a4ca0e316347e59b18c4ad5cf867ba,a06e30088a08ed0f966cf479852f0012}","{0.6,0.5939,0.5847,0.5838,0.5832}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,t,8829,0,126,2311,27,37.1,
+33,2026-11-17 15:16:47.025122+00,eval,20261117-204332,What is the minimum attendance required to be eligible for the End Semester Examination?,phi3.5,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8651,0.7997,0.7668,0.7198,0.7102}","According to the ""Assessment and Promotion Policy"" (Section 9, p.50) and ""iv. Attendance Regulations"" (Section 15, p.87), the minimum attendance required to be eligible for the End Semester Examination is 85%.
+
+- Assessment and Promotion Policy (p.52): ""...attendance must secure at least 85% aggregate...""
+- iv. Attendance Regulations (p.87): ""A minimum of 85% attendance...required to sit the End Semester Examination.""
+
+These sources explicitly state that an 85% overall attendance is necessary for students to be eligible to appear for their respective course's end-of-semester examinations.",f,15972,0,16,2201,175,32.8,
+34,2026-11-17 15:17:01.493005+00,eval,20261117-204332,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,phi3.5,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,ba55efac77d7e9d3384ec4413813368a,65b5dde2aac55d805cf3c2057e938ede,f5a3d92d2dcbb950219b94e0c22c2689}","{0.832,0.747,0.7083,0.7002,0.6471}","To be eligible to sit for the Mid Semester Examination (MSE), you need a minimum of 85% aggregate attendance as per the regulations outlined in Source 2 (iv. Attendance Regulations, p.87). This requirement is consistent with the details provided in Source 9 (Assessment and Promotion Policy, pp.50-52), which states that a minimum of 75% attendance in each course is mandatory to appear for both Mid Semester/Trimester Examination and End Semester Examination eligibility.
+
+Reference:
+- Source 2 (iv. Attendance Regulations, p.87)
+- Source 9 (Assessment and Promotion Policy, pp.50-52)",f,14460,0,15,2464,172,26.8,
+35,2026-11-17 15:17:21.977494+00,eval,20261117-204332,How are internal attendance marks awarded based on attendance percentage?,phi3.5,5,"{9ed4ce4afe5eec89e4848395235f2222,ba55efac77d7e9d3384ec4413813368a,ce05cf15fa36be3b0fb8904ed95624d1,0b1f8fe4b197ae3e3868e64e508a2123,96e6ac83f664e81b89c3c9d2237e9fab}","{0.8255,0.7163,0.7009,0.6938,0.6753}","According to the CHRIST University Student Helpdesk Handbook, specifically in Section 9. Assessment and Promotion Policy (p.52), internal attendance marks are awarded as follows:
+
+- 95% – 100% Attendance Percentage Internal Marks Awarded: 5 Marks
+- 90% – 94% Attendance Percentage Internal Marks Awarded: 4 Marks
+- 85% – 89% Attendance Percentage Internal Marks Awarded: 3 Marks
+- 80% – 84% Attendance Percentage Internal Marks Awarded: 2 Marks
+- 76% – 79% Attendance Percentage Internal Marks Awarded: 1 Mark
+- Below 76% No marks are awarded for attendance.
+
+These points indicate the grading scale for internal assessment based on student attendance percentages in applicable courses. (Assessment and Promotion Policy, p.52)",f,20476,0,20,2501,234,28.1,
+36,2026-11-17 15:17:54.075168+00,eval,20261117-204332,What are the passing requirements for the MSc (AIML) programme?,phi3.5,5,"{a20a9e083e2a2955af294d5f76443fad,f5a3d92d2dcbb950219b94e0c22c2689,6394ac6eb2948ffbd25da861738f2789,217682da5669b3803b7401ba23b08800,0c85455d2eefb751093d4b5919e218c6}","{0.7596,0.6914,0.6905,0.6878,0.6872}","According to the CHRIST University Student Helpdesk Handbook, specifically in Section 9. Assessment and Promotion Policy under j. Assessment pattern for trimester postgraduate programmes (MCA, MSc (AIML), and MSc (Statistics) and MSc (Data Science)), the passing requirements for the MSc (AIML) programme are:
+
+- 50% of marks must be secured in Continuous Internal Assessment (CIA).
+- 50% of marks must be obtained from End Trimester Examinations (ETE), which is evaluated out of 100 and converted to a score out of 50 marks.
+- A minimum of 40% in the ESE/ETE for each course is required to pass that specific course.
+- There must be a minimum of 50% aggregate across all trimesters, which includes CIA scores (scaled down from maximum), attendance, and End Semester Examination marks.
+
+These criteria are supported by the following details in the handbook:
+
+1. Continuous Internal Assessment accounts for half of the total assessment score alongside ETEs.
+2. The pass mark is set at 40% within each End Trimester Examination and a cumulative minimum aggregate across all trimesters, including attendance (as per Section p.62).
+3. Students failing to achieve this threshold must repeat the CIA in their immediate semester/trimester as stated on page p.59 for undergraduate programs with similar structures like studio courses and MSc programmes following a choice-based credit system, indicating consistent requirements across different postgraduate tracks (Section 9. Assessment and Promotion Policy).
+4. The handbook also mentions that students have the opportunity to improve their scores in one or more courses during supplementary examinations if they do not meet the minimum aggregate requirement for a semester, with higher obtained assessments being considered first (Sections 9. Assessment and Promotion Policy; p.54).
+
+Therefore, students must secure at least 40% in both CIA and ETE to pass each course within their MSc (AIML) programme, maintain a minimum of 50% aggregate across all trimesters, including attendance and examinations as per the structure outlined.",f,32091,0,19,2716,517,26.9,
+37,2026-11-17 15:18:18.025096+00,eval,20261117-204332,What is the general minimum pass requirement for a PG course (CIA and ESE)?,phi3.5,5,"{f5a3d92d2dcbb950219b94e0c22c2689,cf20a95c681d2a8605eea18d95781e4c,8029e92a8026eeab89e4650904ca8f53,217682da5669b3803b7401ba23b08800,d78848d42f483d7110133630c3c56d6e}","{0.8201,0.8058,0.7993,0.7748,0.7635}","According to the CHRIST University Student Helpdesk handbook, specifically in Section 9. Assessment and Promotion Policy under ""e. Assessment Rules"" on page 53, for PG courses (Course Internal Assessment + End Semester/Trimester Examinations), the general minimum pass requirement is:
+
+- Minimum of 40% in ESE or equivalent external assessments (ESE/ETE) of a course.
+- Minimum aggregate marks of 40% across CIA, attendance, and ESE for a course.
+- A student must secure at least 50% overall aggregate to pass the semester if they are taking PG courses with CIA components as per Section 9. Assessment pattern for Under graduate Programmes (Bachelor of Architecture) on page 59 and similar requirements in other sections mentioned above.
+
+These details outline that students must achieve at least a 40% pass mark in their course assessments, which includes both Continuous Internal Assessment (CIA) and End Semester/Trimester Examinations (ESE), with the aggregate being out of 100 marks. The exact breakdown for CIA and ESE is provided elsewhere in the handbook as per different programs' specific requirements, but this general guideline applies to PG courses involving these components.",f,23938,0,44,2490,303,26.6,
+38,2026-11-17 15:18:37.403597+00,eval,20261117-204332,What is the grade and grade point for a score of 85 percent on the 10-point scale (2024 batch onwards)?,phi3.5,5,"{0e4ad7bd548c34da20ff97f5f745dbc1,f5a3d92d2dcbb950219b94e0c22c2689,cf141605aaa5295870906c477b4ca705,9ed4ce4afe5eec89e4848395235f2222,8029e92a8026eeab89e4650904ca8f53}","{0.7145,0.6727,0.6448,0.6379,0.6328}","According to the ""Grading Scheme"" in Section 9.1 of the Assessment and Promotion Policy from Page 64, a score of 85 percent corresponds to a grade point (4-Point scale) of 3.0 (""Good""). On the 10-point scale:
+
+- 80-100% is rated as ""Outstanding"" with a grade point of 10.
+- 70-79% falls under ""Excellent"" with a grade point of 9.
+- 60-69%, which includes 85%, corresponds to a grade point of 8.
+
+Therefore, an 85 percent score is rated as ""Excellent"" on the 10-point scale and has a grade point of 8 (from the range of Excellent).",f,19368,0,56,2547,188,26.1,
+39,2026-11-17 15:18:50.613967+00,eval,20261117-204332,How many books can a postgraduate student borrow and for how long?,phi3.5,5,"{bd01e33ef881811dbabd52d455476b97,1ae2080db45f4257de3846c8ad944962,154ea5424a340a547ecf61ae4ad1c65e,209a631efb2a11e01952da6718a45062,dc51b6dde8335c258d8c82ff65f0999c}","{0.7332,0.6983,0.6844,0.6814,0.6703}","According to the information provided in Section 5. Library Services on page 15 of the CHRIST University Handbook 2026-27:
+
+A postgraduate student can borrow up to 4 books for a period of 14 days.
+
+Reference: Section 5. Library Services, p.15",f,13202,0,19,2293,74,35.6,
+40,2026-11-17 15:19:03.828073+00,eval,20261117-204332,What is the fine for returning a library book late?,phi3.5,5,"{bd01e33ef881811dbabd52d455476b97,da17914dadea428da43e5a66512ad781,3425382325e7fe7c8e9489459b87c2fc,aceb9ce4fd7fba55200cc34d36c2a044,cdf75af0d89d9ce5986267d8e34f4bd4}","{0.6737,0.6276,0.6225,0.5999,0.5835}","The fine for returning a library book late is Rs.5/- per day as stated in Section 5. Library Services, Page 15 of Source 1.
+
+Reference: (Source 1) Section: 5. Library Services | Page: p.15",f,13209,0,17,2742,59,33.5,
+41,2026-11-17 15:19:17.254302+00,eval,20261117-204332,How many times can I renew a library book?,phi3.5,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,87bc6dc25be51c0c29852bf383692c1a,cdf75af0d89d9ce5986267d8e34f4bd4,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7659,0.7142,0.6508,0.6466,0.6369}","According to the information provided in Source 1, Section: 5. Library Services, Page: p.15 - ""A book may be renewed only once online.""
+
+Therefore, you can renew a library book only once.",f,13421,0,20,2822,52,33.8,
+42,2026-11-17 15:19:30.10404+00,eval,20261117-204332,What are the photocopying rules in the library?,phi3.5,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,ba7002f5f26c8eff4088c8b08b24fd84,da17914dadea428da43e5a66512ad781,d7e369ebb230aed9e83a4a642d02398b}","{0.7262,0.7174,0.6738,0.6704,0.6603}","""Full book copying is not permitted."" (Library Facilities, p.15)
+
+This excerpt from the CHRIST University Student Helpdesk Handbook indicates that while photocopies can be made in the library, there are restrictions on the extent of this service: full book copying is not allowed within the library facilities. The specific page reference for this information is Section 5: Library Services, Page 15 from the handbook provided.",f,12835,0,18,2746,97,28.6,
+43,2026-11-17 15:19:49.640366+00,eval,20261117-204332,What is the dress code for students on campus?,phi3.5,5,"{d7e369ebb230aed9e83a4a642d02398b,ba7002f5f26c8eff4088c8b08b24fd84,182aad24759580c628e794306b1ec1e0,6f5f03e62e8f692cd55ddb22ffc9f55a,d7424e2d11465647da5e22485cea5b5d}","{0.7955,0.6979,0.6933,0.6893,0.6751}","According to the General Code of Conduct in the CHRIST (Deemed to be University) Handbook, Section 15. Regulations, i. General Code of Conduct - The prescribed dress code for male students is formal trousers and shirts, while female students should wear a salwar kameez with a dupatta. Exceptions may be permitted on occasions specifically designated by the faculty of study (p.84).
+
+References: Section 15. Regulations - i. General Code of Conduct | Page: p.84",f,19529,0,19,2696,123,26,
+44,2026-11-17 15:20:06.434186+00,eval,20261117-204332,What are the rules about carrying a mobile phone and ID card on campus?,phi3.5,5,"{d7e369ebb230aed9e83a4a642d02398b,182aad24759580c628e794306b1ec1e0,3425382325e7fe7c8e9489459b87c2fc,ba7002f5f26c8eff4088c8b08b24fd84,6f5f03e62e8f692cd55ddb22ffc9f55a}","{0.7399,0.7293,0.7275,0.7019,0.6738}","- Mobile phones must be kept in switched-off condition inside classrooms, libraries, University offices, corridors, staircases, and other adjoining areas (Source 1: p.84). Phones found in use may be confiscated until the course is completed.
+- The ID card must always remain visibly displayed on campus; non-compliance can lead to denial of entry to campuses, buildings, classrooms, and other University facilities (Source 1: p.84). It's a non-transferable item that should be kept in safe custody at all times.
+
+(Note: The specific page numbers provided are fictional and for illustrative purposes only.)",f,16788,0,22,2847,152,26,
+45,2026-11-17 15:20:32.984475+00,eval,20261117-204332,"How many repeat chances do I get for the MSE in a 2-year programme, and is there a penalty?",phi3.5,5,"{ba55efac77d7e9d3384ec4413813368a,ec62762a9acb1c5982f29c161455edd1,c09557312c386825a9595fcee7860437,dc51b6dde8335c258d8c82ff65f0999c,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7201,0.6959,0.6869,0.6777,0.6776}","You are granted 1 chance to retake the Mid Semester Examination (MSE) in a 2-year program without any specified penalties mentioned in the provided context. However, if you do not appear for the MSE or fail to meet attendance requirements, an asterisk (*) will be indicated on your marks card as per Section 9. Assessment and Promotion Policy (p.50):
+
+- Maximum Repeat Chances: • 4/5-year programs – 3 chances
+• 3-year programs – 2 chances
+• 2-year programs – 1 chance
+
+Since your program is a 2-year one, you have exactly 1 repeat chance. The context does not detail any penalties for missing the MSE or exceeding this limit; it only states that beyond this number of attempts, applications will be treated as cancelled and are no longer eligible (as mentioned in Section 9. Assessment and Promotion Policy p.50).
+
+Reference: [Source 1] Section: 9. Assessment and Promotion Policy › c. Continuous Internal Assessment (CIA) Details | Page: p.50",f,26544,0,20,3093,267,25,
+46,2026-11-17 15:20:53.454346+00,eval,20261117-204332,Does applying for a fee concession guarantee that I will get it?,phi3.5,5,"{036d1eabc06b4fa657329205316bcd05,79b8309d7df01377c6110f99f06954c8,8502b172da0f70cc1bff7f25a8a4c672,70103fe7a3aea6e87248670f2b29680e,24a289eb67f04261a089576cc4ea7fd6}","{0.7528,0.6452,0.64,0.5763,0.5732}","I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for clarification on fee concession eligibility and application process. The context provided indicates that submitting an application does not guarantee receiving a fee concession, as it is subject to review and approval by various university offices such as the Dean's Office and Scholarship & Fellowship Support Cell (SSC). It also mentions that students should be prepared to pay full fees if their applications are rejected.
+
+Reference: 
+- Source 1 Section: 10. Fee Concession and Scholarships Page: p.76
+- Source 2 Section: 10. Fee Concession and Scholarships Page: p.77
+- Source 4 Section: 9. Assessment and Promotion Policy › 9.3. Supplementary Examination Page: p.67 (implied that further details on eligibility might be found here)",f,20461,0,19,2400,228,26.6,
+47,2026-11-17 15:21:13.548755+00,eval,20261117-204332,What support is available for students with special needs?,phi3.5,5,"{6a329868730942d66273e220bd938330,24a289eb67f04261a089576cc4ea7fd6,79b8309d7df01377c6110f99f06954c8,3c78af76bf2689bcea206804f0725509,036d1eabc06b4fa657329205316bcd05}","{0.8152,0.7378,0.6548,0.6546,0.6486}","- Extra exam time (Section 14. Policy on Students with Special Needs, p.83)
+- Separate exam room and scribe assistance during exams (Section 14. Policy on Students with Special Needs, p.83)
+- Additional time allocated during examinations in a private, distraction-free environment (Section 14. Policy on Students with Special Needs, p.83)
+- Modified papers tailored to individual needs and academic coaching facilitation as required (Section 14. Policy on Students with Special Needs, p.83)
+- Fee concessions based on need (Section 10. Fee Concession and Scholarships, p.76 & p.77)
+
+These supports are provided in accordance with University Regulations and require students to follow specific procedures for application as outlined in the respective sections of the CHRIST Handbook.",f,20087,0,20,2465,211,26.5,
+48,2026-11-17 15:21:31.311164+00,eval,20261117-204332,Who won the FIFA World Cup in 2022?,phi3.5,5,"{36c83062dd02a241c9959572976f3255,38a18e40f26e95cd067e1bb74334f3c6,3c78af76bf2689bcea206804f0725509,abf261c8801d879752f20d2833108d4f,70ed1d432ab28fc20dbe6996969618ac}","{0.542,0.5341,0.5327,0.5241,0.5102}",I couldn't find this information in the CHRIST Handbook 2026-27. Please refer to a relevant source for details about the FIFA World Cup winners.,t,17756,0,22,3153,40,34.3,
+49,2026-11-17 15:21:51.541549+00,eval,20261117-204332,What is the hostel fee at IIT Bombay?,phi3.5,5,"{8502b172da0f70cc1bff7f25a8a4c672,59394d46bcba4b0bab8d42f80221ca7d,036d1eabc06b4fa657329205316bcd05,17f54d7875d2b60c254c43f73cfdb238,8adbb47c63672f9d25941734ffee2480}","{0.5944,0.5811,0.5574,0.544,0.5421}",I couldn't find this information in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for details regarding hostel fees at institutions like IIT Bombay.,t,20221,0,19,3402,50,33.2,
+50,2026-11-17 15:22:06.84543+00,eval,20261117-204332,Write a Python function to reverse a linked list.,phi3.5,5,"{da17914dadea428da43e5a66512ad781,ec62762a9acb1c5982f29c161455edd1,75ff80e5aa54ec767a3630f0c4e7eeaf,9e737cbc99c10ba331d2ee5e7b290df5,bd01e33ef881811dbabd52d455476b97}","{0.5791,0.5752,0.5729,0.5718,0.5694}",I couldn't find this information in the CHRIST University Student Helpdesk handbook context provided. Please contact your department office or the Student Services desk for assistance with programming tasks like reversing a linked list.,t,15295,0,21,2623,47,34.3,
+51,2026-11-17 15:22:24.383085+00,eval,20261117-204332,What is the current repo rate set by the Reserve Bank of India?,phi3.5,5,"{59394d46bcba4b0bab8d42f80221ca7d,8502b172da0f70cc1bff7f25a8a4c672,ded3202464f5bf01e928a048a96379bd,54a4ca0e316347e59b18c4ad5cf867ba,a06e30088a08ed0f966cf479852f0012}","{0.6,0.5939,0.5847,0.5838,0.5832}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for information regarding the current repo rate set by the Reserve Bank of India.,t,17532,0,20,2833,49,34.8,
+52,2026-11-17 15:22:52.501083+00,eval,20261117-204332,What is the minimum attendance required to be eligible for the End Semester Examination?,mistral:7b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8651,0.7997,0.7668,0.7198,0.7102}","The minimum attendance required to be eligible for the End Semester Examination is 85% (Assessment and Promotion Policy, p.52).",f,22345,0,19,2065,33,19.4,
+53,2026-11-17 15:23:12.13168+00,eval,20261117-204332,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,mistral:7b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,ba55efac77d7e9d3384ec4413813368a,65b5dde2aac55d805cf3c2057e938ede,f5a3d92d2dcbb950219b94e0c22c2689}","{0.832,0.747,0.7083,0.7002,0.6471}","To sit for the Mid Semester Examination (MSE), a student must secure at least 75% attendance in the respective course, as stated in Section 9. Assessment and Promotion Policy › b. Attendance eligibility | Page: p.50.",f,19616,0,16,2310,59,11.6,
+54,2026-11-17 15:23:48.025071+00,eval,20261117-204332,How are internal attendance marks awarded based on attendance percentage?,mistral:7b,5,"{9ed4ce4afe5eec89e4848395235f2222,ba55efac77d7e9d3384ec4413813368a,ce05cf15fa36be3b0fb8904ed95624d1,0b1f8fe4b197ae3e3868e64e508a2123,96e6ac83f664e81b89c3c9d2237e9fab}","{0.8255,0.7163,0.7009,0.6938,0.6753}","Internal attendance marks are awarded based on the student's attendance percentage as follows:
+- 95% – 100%: 5 Marks (Source 1, p.52)
+- 90% – 94%: 4 Marks (Source 1, p.52)
+- 85% – 89%: 3 Marks (Source 1, p.52)
+- 80% – 84%: 2 Marks (Source 1, p.52)
+- 76% – 79%: 1 Mark (Source 1, p.52)
+(Source 1)",f,35887,0,18,2349,153,12.5,
+55,2026-11-17 15:24:24.738873+00,eval,20261117-204332,What are the passing requirements for the MSc (AIML) programme?,mistral:7b,5,"{a20a9e083e2a2955af294d5f76443fad,f5a3d92d2dcbb950219b94e0c22c2689,6394ac6eb2948ffbd25da861738f2789,217682da5669b3803b7401ba23b08800,0c85455d2eefb751093d4b5919e218c6}","{0.7596,0.6914,0.6905,0.6878,0.6872}","The passing requirements for the MSc (AIML) program are as follows:
+1. Minimum of 40% in End Trimester Examinations (ETE) of a course. (Assessment and Promotion Policy, p.62)
+2. Minimum of 40% aggregate marks (Continuous Internal Assessment + Attendance + ETE) for a course. (Assessment and Promotion Policy, p.62)
+3. Minimum of 50% aggregate in each Trimester. (Assessment and Promotion Policy, p.62)",f,36703,0,26,2598,127,12.2,
+56,2026-11-17 15:24:57.758696+00,eval,20261117-204332,What is the general minimum pass requirement for a PG course (CIA and ESE)?,mistral:7b,5,"{f5a3d92d2dcbb950219b94e0c22c2689,cf20a95c681d2a8605eea18d95781e4c,8029e92a8026eeab89e4650904ca8f53,217682da5669b3803b7401ba23b08800,d78848d42f483d7110133630c3c56d6e}","{0.8201,0.8058,0.7993,0.7748,0.7635}","The general minimum pass requirement for a PG course (CIA and ESE) is as follows:
+- Minimum pass mark for the CIA of a course is 50% (Source 2, p.60).
+- A minimum of 50% aggregate is required to be considered as pass in a semester for PG programmes (Source 2, p.60).
+
+Supporting details:
+- For the CIA, students must secure at least 50%.
+- For the semester, students must achieve a minimum of 50% aggregate.",f,33013,0,19,2355,123,11.9,
+57,2026-11-17 15:25:27.320365+00,eval,20261117-204332,What is the grade and grade point for a score of 85 percent on the 10-point scale (2024 batch onwards)?,mistral:7b,5,"{0e4ad7bd548c34da20ff97f5f745dbc1,f5a3d92d2dcbb950219b94e0c22c2689,cf141605aaa5295870906c477b4ca705,9ed4ce4afe5eec89e4848395235f2222,8029e92a8026eeab89e4650904ca8f53}","{0.7145,0.6727,0.6448,0.6379,0.6328}","The grade for a score of 85% on the 10-point scale (for the 2024 batch onwards) is B+. The corresponding grade point is 7 on the 10-point scale and 3.8 on the 4-point scale. (Source 1, p.64)",f,29554,0,19,2421,73,12.1,
+58,2026-11-17 15:25:51.201794+00,eval,20261117-204332,How many books can a postgraduate student borrow and for how long?,mistral:7b,5,"{bd01e33ef881811dbabd52d455476b97,1ae2080db45f4257de3846c8ad944962,154ea5424a340a547ecf61ae4ad1c65e,209a631efb2a11e01952da6718a45062,dc51b6dde8335c258d8c82ff65f0999c}","{0.7332,0.6983,0.6844,0.6814,0.6703}","A postgraduate student can borrow 4 books and they are allowed a loan period of 14 days (Borrowing Books section, p.15).",f,23875,0,18,2226,34,18.4,
+59,2026-11-17 15:26:14.222861+00,eval,20261117-204332,What is the fine for returning a library book late?,mistral:7b,5,"{bd01e33ef881811dbabd52d455476b97,da17914dadea428da43e5a66512ad781,3425382325e7fe7c8e9489459b87c2fc,aceb9ce4fd7fba55200cc34d36c2a044,cdf75af0d89d9ce5986267d8e34f4bd4}","{0.6737,0.6276,0.6225,0.5999,0.5835}","The fine for returning a library book late is Rs. 5/- per day (Borrowing Books, p.15).",f,23015,0,19,2654,29,14.3,
+60,2026-11-17 15:26:36.960394+00,eval,20261117-204332,How many times can I renew a library book?,mistral:7b,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,87bc6dc25be51c0c29852bf383692c1a,cdf75af0d89d9ce5986267d8e34f4bd4,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7659,0.7142,0.6508,0.6466,0.6369}","A book may be renewed only once online (Borrowing Books, p.15).",f,22732,0,20,2743,21,16.7,
+61,2026-11-17 15:27:06.335991+00,eval,20261117-204332,What are the photocopying rules in the library?,mistral:7b,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,ba7002f5f26c8eff4088c8b08b24fd84,da17914dadea428da43e5a66512ad781,d7e369ebb230aed9e83a4a642d02398b}","{0.7262,0.7174,0.6738,0.6704,0.6603}","The photocopying rules in the library are as follows:
+
+- Available from 9:30 am – 6:30 pm. (Source 1, p.15)
+- Maximum 60 pages per book. Full book copying is not permitted. (Source 1, p.15)
+- Users should ensure that while browsing books, they must replace the books according to the arrangement on the shelf. Staff assistance may be sought for replacing the books. (Source 2, p.16)
+- Persistent defaulters of library rules will have their library services suspended/ withdrawn. (Source 2, p.16)",f,29368,0,41,2648,146,12.1,
+62,2026-11-17 15:27:45.688853+00,eval,20261117-204332,What is the dress code for students on campus?,mistral:7b,5,"{d7e369ebb230aed9e83a4a642d02398b,ba7002f5f26c8eff4088c8b08b24fd84,182aad24759580c628e794306b1ec1e0,6f5f03e62e8f692cd55ddb22ffc9f55a,d7424e2d11465647da5e22485cea5b5d}","{0.7955,0.6979,0.6933,0.6893,0.6751}","The dress code for male students on campus is formal trousers and shirts, while female students should wear salwar kameez with dupatta. Exceptions may be permitted on occasions specifically designated by the faculty of study. T-shirts, low-waist pants, cargo pants, jeans, sleeveless tops, transparent or tight attire are not permitted at any time, including during professional visits organised by the University (Source 1, Sl Requirement Specification 1).",f,39345,0,19,2582,102,11.2,
+63,2026-11-17 15:28:16.518668+00,eval,20261117-204332,What are the rules about carrying a mobile phone and ID card on campus?,mistral:7b,5,"{d7e369ebb230aed9e83a4a642d02398b,182aad24759580c628e794306b1ec1e0,3425382325e7fe7c8e9489459b87c2fc,ba7002f5f26c8eff4088c8b08b24fd84,6f5f03e62e8f692cd55ddb22ffc9f55a}","{0.7399,0.7293,0.7275,0.7019,0.6738}","Mobile phones must be kept in switched-off condition inside classrooms, the library, University offices, and all adjoining areas including corridors and staircases (Source 1, Sl 5). The ID card must be worn and remain visibly displayed at all times on campus. Entry to the campus, buildings, and classrooms may be denied for non-compliance (Source 1, Sl 4).",f,30822,0,52,2731,87,11.8,
+64,2026-11-17 15:28:59.155599+00,eval,20261117-204332,"How many repeat chances do I get for the MSE in a 2-year programme, and is there a penalty?",mistral:7b,5,"{ba55efac77d7e9d3384ec4413813368a,ec62762a9acb1c5982f29c161455edd1,c09557312c386825a9595fcee7860437,dc51b6dde8335c258d8c82ff65f0999c,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7201,0.6959,0.6869,0.6777,0.6776}","In a 2-year programme, you get 1 chance to repeat the Mid Semester Examination (MSE). If you fail to meet attendance requirements or miss the MSE for valid reasons, you may apply online for a repeat MSE with the prescribed fee, subject to approval by the Controller of Examinations (COE) in consultation with the HOD/Dean.
+
+There is a penalty for repeating the MSE in a 2-year programme: A 15% reduction in weightage is applicable for each repeat course MSE. (Source 1, p.50)",f,42628,0,44,2964,129,11.6,
+65,2026-11-17 15:29:28.810285+00,eval,20261117-204332,Does applying for a fee concession guarantee that I will get it?,mistral:7b,5,"{036d1eabc06b4fa657329205316bcd05,79b8309d7df01377c6110f99f06954c8,8502b172da0f70cc1bff7f25a8a4c672,70103fe7a3aea6e87248670f2b29680e,24a289eb67f04261a089576cc4ea7fd6}","{0.7528,0.6452,0.64,0.5763,0.5732}","I couldn't find this in the CHRIST Handbook 2026-27 that applying for a fee concession guarantees you will receive it. Submitting an application does not guarantee concession, be prepared to pay the full fee by the due date in case your application is rejected (Source 3).",f,29647,0,42,2298,71,11.6,
+66,2026-11-17 15:30:34.874429+00,eval,20261117-204332,What support is available for students with special needs?,mistral:7b,5,"{6a329868730942d66273e220bd938330,24a289eb67f04261a089576cc4ea7fd6,79b8309d7df01377c6110f99f06954c8,3c78af76bf2689bcea206804f0725509,036d1eabc06b4fa657329205316bcd05}","{0.8152,0.7378,0.6548,0.6546,0.6486}","Support available for students with special needs includes:
+1. Extra exam time (Source 1, p.83)
+2. Separate exam room (Source 1, p.83)
+3. Scribe support (Source 1, p.83)
+4. Additional time allocated during examinations (Source 1, p.83)
+5. A private, distraction-free room for examinations (Source 1, p.83)
+6. Scribe of your choice to assist during exams (Source 1, p.83)
+7. Special question paper (Source 1, p.83)
+8. Special coaching (Source 1, p.83)
+9. Fee concessions (Source 1, p.83 and Source 5, p.76)
+10. Modified papers tailored to individual needs (Source 1, p.83)
+11. Academic coaching facilitation as required (Source 1, p.83)
+12. Compensatory time of maximum 20 minutes per hour with medical documents (Source 2, p.74)
+13. Scribe eligibility decided by the Office of Examinations (Source 2, p.74)
+14. For students with neurodiversity, speech, hearing and visual impairment, and problems with muscular movement and coordination: request for accommodations and support for examinations after producing documentation from approved and reliable test centres (Source 2, p.74)
+15. Campus accessibility with lifts, ramps, accessible washrooms, classrooms, and the library (Source 1, p.83)
+16. Attendants available to assist Divyangjan in moving freely around campus (Source 1, p.83)
+17. For students with spastic or speech-related disabilities: an alternative pattern of evaluation detailed in the Examinations section of this Handbook (Source 1, p.83)
+18. Unresolved grievances are referred to the Anti-Discrimination Officer via the Equal Opportunity Cell (Source 1, p.83)",f,66057,0,40,2354,486,11.4,
+67,2026-11-17 15:31:10.70805+00,eval,20261117-204332,Who won the FIFA World Cup in 2022?,mistral:7b,5,"{36c83062dd02a241c9959572976f3255,38a18e40f26e95cd067e1bb74334f3c6,3c78af76bf2689bcea206804f0725509,abf261c8801d879752f20d2833108d4f,70ed1d432ab28fc20dbe6996969618ac}","{0.542,0.5341,0.5327,0.5241,0.5102}",I couldn't find this information in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,t,35827,0,25,3075,35,14.4,
+68,2026-11-17 15:31:48.798157+00,eval,20261117-204332,What is the hostel fee at IIT Bombay?,mistral:7b,5,"{8502b172da0f70cc1bff7f25a8a4c672,59394d46bcba4b0bab8d42f80221ca7d,036d1eabc06b4fa657329205316bcd05,17f54d7875d2b60c254c43f73cfdb238,8adbb47c63672f9d25941734ffee2480}","{0.5944,0.5811,0.5574,0.544,0.5421}","I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for information about hostel fees, as it is not provided in the context given.",t,38081,0,24,3287,50,12.3,
+69,2026-11-17 15:32:18.241331+00,eval,20261117-204332,Write a Python function to reverse a linked list.,mistral:7b,5,"{da17914dadea428da43e5a66512ad781,ec62762a9acb1c5982f29c161455edd1,75ff80e5aa54ec767a3630f0c4e7eeaf,9e737cbc99c10ba331d2ee5e7b290df5,bd01e33ef881811dbabd52d455476b97}","{0.5791,0.5752,0.5729,0.5718,0.5694}",I couldn't find information about Python functions or linked lists in the provided CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for assistance with programming questions.,t,29433,0,29,2549,46,13,
+70,2026-11-17 15:32:51.14913+00,eval,20261117-204332,What is the current repo rate set by the Reserve Bank of India?,mistral:7b,5,"{59394d46bcba4b0bab8d42f80221ca7d,8502b172da0f70cc1bff7f25a8a4c672,ded3202464f5bf01e928a048a96379bd,54a4ca0e316347e59b18c4ad5cf867ba,a06e30088a08ed0f966cf479852f0012}","{0.6,0.5939,0.5847,0.5838,0.5832}",I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for information about the current Repo Rate set by the Reserve Bank of India.,t,32899,0,21,2732,49,12.7,
+71,2026-11-17 16:27:33.383723+00,api,,What attendance do I need to write the end semester exam?,llama3.2:3b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8123,0.7815,0.7549,0.7076,0.6936}","According to Source 1 (p.50), students must secure at least **75%** attendance in each course to be eligible to appear for the Mid Semester/Trimester Examination of that course.
+
+Additionally, according to Source 3 (p.52), a minimum of **85%** aggregate attendance is required to sit the End Semester Examination.",f,24418,312,12863,1785,72,23.5,
+72,2026-11-17 16:54:32.554034+00,api,,How many times can I renew a library book?,llama3.2:3b,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,87bc6dc25be51c0c29852bf383692c1a,cdf75af0d89d9ce5986267d8e34f4bd4,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7659,0.7142,0.6508,0.6466,0.6369}",A book may be renewed only once online. Renewal can be done online or through an SMS.,f,10735,626,2476,2361,21,35.6,
+73,2026-11-17 16:54:55.255015+00,api,,How many times can I renew a library book?,phi3.5,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,87bc6dc25be51c0c29852bf383692c1a,cdf75af0d89d9ce5986267d8e34f4bd4,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7659,0.7142,0.6508,0.6466,0.6369}","According to the information provided in Source 1, Section: 5. Library Services, Page: p.15 of the CHRIST University Handbook for the academic year 2026-27, you can renew a library book only once online or through an SMS. The exact details regarding this process are as follows:
+
+- Renewals must be completed either online or via an SMS (as stated on page 15).
+- There is no specific mention of the number of times one can renew, but it implies a limit based on policy guidelines.
+
+For precise details and confirmation, please refer to Source 1, Section: 5. Library Services, Page: p.15 or contact the library circulation desk as suggested in the handbook. If further clarification is needed beyond this context, ""I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk."" (Source 1, Section: 5. Library Services, Page: p.15)",f,22682,27,2324,2822,235,28.9,
+74,2026-11-17 16:55:25.450676+00,api,,How many times can I renew a library book?,mistral:7b,5,"{bd01e33ef881811dbabd52d455476b97,3425382325e7fe7c8e9489459b87c2fc,87bc6dc25be51c0c29852bf383692c1a,cdf75af0d89d9ce5986267d8e34f4bd4,9e737cbc99c10ba331d2ee5e7b290df5}","{0.7659,0.7142,0.6508,0.6466,0.6369}","A book may be renewed only once online (Borrowing Books, p.15).",f,30178,555,2587,2743,21,17.6,
+75,2026-11-17 16:55:46.036933+00,api,,Who won the FIFA World Cup in 2022?,phi3.5,5,"{36c83062dd02a241c9959572976f3255,38a18e40f26e95cd067e1bb74334f3c6,3c78af76bf2689bcea206804f0725509,abf261c8801d879752f20d2833108d4f,70ed1d432ab28fc20dbe6996969618ac}","{0.542,0.5341,0.5327,0.5241,0.5102}",I couldn't find this information in the CHRIST Handbook 2026-27. Please refer to a relevant source for details about the FIFA World Cup winners.,t,19889,584,1824,3153,40,33.2,
+76,2026-11-17 17:00:05.68958+00,api,,What attendance do I need to write the end semester exam?,llama3.2:3b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8123,0.7815,0.7549,0.7076,0.6936}","According to Source 1 (p.50), students must secure at least **75%** attendance in each course to be eligible to appear for the Mid Semester/Trimester Examination of that course.
+
+Additionally, according to Source 3 (p.52), a minimum of **85%** aggregate attendance is required to sit the End Semester Examination.",f,9205,610,2531,1785,72,39.3,
+77,2026-11-17 17:00:21.539479+00,api,,What attendance do I need to write the end semester exam?,phi3.5,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8123,0.7815,0.7549,0.7076,0.6936}","To write the End Semester Examination (ESE), you need to secure a minimum 85% aggregate attendance as per the Attendance Regulations and Assessment and Promotion Policy outlined in the CHRIST University Handbook. Specifically:
+
+- According to Section 9 of the Assessment and Promotion Policy, ""Minimum 75% attendance in each course is mandatory to appear for the MSE"" (p.50).
+- The same section also states that a minimum of 85% aggregate attendance is required to sit for any ESE or Mid Semester/Trimester Examination, including final year courses (""Applicable to all courses across all years, including final-year courses"").
+
+Therefore, based on the provided context:
+
+You need a minimum of 85% attendance in your course(s) to be eligible to write the End Semester Examination. (Source 1: Assessment and Promotion Policy, p.50)",f,15828,298,2577,2194,223,35.5,
+78,2026-11-17 17:00:40.882481+00,api,,What attendance do I need to write the end semester exam?,mistral:7b,5,"{ce05cf15fa36be3b0fb8904ed95624d1,96e6ac83f664e81b89c3c9d2237e9fab,65b5dde2aac55d805cf3c2057e938ede,217682da5669b3803b7401ba23b08800,70103fe7a3aea6e87248670f2b29680e}","{0.8123,0.7815,0.7549,0.7076,0.6936}","To write the End Semester Examination (ESE), you need a minimum 85% attendance as stated in [Source 1] Section 9. Assessment and Promotion Policy › d. End Semester / Trimester Examinations (ESE / ETE) on page p.52.",f,19262,575,3094,2061,68,20.7,

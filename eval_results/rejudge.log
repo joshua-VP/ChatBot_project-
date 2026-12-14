@@ -1,0 +1,62 @@
+run 20261117-214023-rejudge-20261117-204332: re-scoring 57 stored answers from run 20261117-204332, judge = mistral:7b
+
+
+== judging with mistral:7b: loading... ok
+  [1/57] llama3.2:3b    q1 faith 1.00 rel 1.00
+  [2/57] llama3.2:3b    q2 faith 1.00 rel 1.00
+  [3/57] llama3.2:3b    q3 faith 1.00 rel 1.00
+  [4/57] llama3.2:3b    q4 faith 1.00 rel 0.60
+  [5/57] llama3.2:3b    q5 faith 1.00 rel 0.00
+  [6/57] llama3.2:3b    q6 faith 0.80 rel 0.33
+  [7/57] llama3.2:3b    q7 faith 1.00 rel 1.00
+  [8/57] llama3.2:3b    q8 faith 1.00 rel 0.50
+  [9/57] llama3.2:3b    q9 faith 1.00 rel 0.50
+  [10/57] llama3.2:3b   q10 faith 1.00 rel 0.67
+  [11/57] llama3.2:3b   q11 faith 1.00 rel 0.50
+  [12/57] llama3.2:3b   q12 faith 0.67 rel 0.83
+  [13/57] llama3.2:3b   q13 faith 1.00 rel 0.50
+  [14/57] llama3.2:3b   q14 faith 1.00 rel 0.50
+  [15/57] llama3.2:3b   q15 faith 1.00 rel 0.67
+  [20/57] phi3.5         q1 faith 1.00 rel 1.00
+  [21/57] phi3.5         q2 faith 1.00 rel 0.00
+  [22/57] phi3.5         q3 faith 1.00 rel 1.00
+  [23/57] phi3.5         q4 faith 1.00 rel 0.60
+  [24/57] phi3.5         q5 faith 1.00 rel 1.00
+  [25/57] phi3.5         q6 faith 1.00 rel 1.00
+  [26/57] phi3.5         q7 faith 1.00 rel 1.00
+  [27/57] phi3.5         q8 faith 1.00 rel 1.00
+  [28/57] phi3.5         q9 faith 1.00 rel 1.00
+  [29/57] phi3.5        q10 faith 1.00 rel 0.25
+  [30/57] phi3.5        q11 faith 1.00 rel 0.50
+  [31/57] phi3.5        q12 faith 1.00 rel 1.00
+  [32/57] phi3.5        q13 faith 0.50 rel 0.67
+  [33/57] phi3.5        q14 faith 1.00 rel 1.00
+  [34/57] phi3.5        q15 faith 1.00 rel 0.33
+  [39/57] mistral:7b     q1 faith 1.00 rel 1.00
+  [40/57] mistral:7b     q2 faith 1.00 rel 1.00
+  [41/57] mistral:7b     q3 faith 1.00 rel 1.00
+  [42/57] mistral:7b     q4 faith 0.75 rel 0.75
+  [43/57] mistral:7b     q5 faith 0.67 rel 0.33
+  [44/57] mistral:7b     q6 faith 0.67 rel 0.50
+  [45/57] mistral:7b     q7 faith 1.00 rel 1.00
+  [46/57] mistral:7b     q8 faith 1.00 rel 0.50
+  [47/57] mistral:7b     q9 faith 1.00 rel 0.50
+  [48/57] mistral:7b    q10 faith 1.00 rel 1.00
+  [49/57] mistral:7b    q11 faith 1.00 rel 0.75
+  [50/57] mistral:7b    q12 faith 1.00 rel 0.86
+  [51/57] mistral:7b    q13 faith 1.00 rel 0.67
+  [52/57] mistral:7b    q14 faith 1.00 rel 0.67
+  [53/57] mistral:7b    q15 faith 1.00 rel 0.67
+
+### Model comparison — run `20261117-214023-rejudge-20261117-204332` (judge: `mistral:7b`)
+
+| Rank | Model | Quality | Faithfulness | Relevance | Keyword recall | Refusal acc. | Retrieval hit@5 | Avg latency | p95 latency | Tokens/s | Avg answer tokens |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | **phi3.5** (Microsoft) | 87% | 97% | 76% | 84% | 100% | 100% | 18.6s | 26.5s | 29.8 | 160 |
+| 2 | **mistral:7b** (Mistral AI) | 84% | 94% | 75% | 82% | 100% | 100% | 32.6s | 42.6s | 13.2 | 98 |
+| 3 | **llama3.2:3b** (Meta) | 81% | 96% | 64% | 77% | 100% | 100% | 8.9s | 11.8s | 35.8 | 61 |
+
+Quality = 0.4·faithfulness + 0.3·relevance + 0.3·keyword recall. Latency excludes model load. Retrieval is shared, so hit@5 is the same for every model.
+
+saved: /Users/neeeha_k/christ-helpdesk/eval_results/20261117-214023-rejudge-20261117-204332/ (per_question.csv, summary.csv, summary.md) and /Users/neeeha_k/christ-helpdesk/eval_results/latest.json
+total time 43.5 min

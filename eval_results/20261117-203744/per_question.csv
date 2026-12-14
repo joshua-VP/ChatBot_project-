@@ -1,0 +1,33 @@
+run_id,model,question_id,kind,question,answer,refused,retrieval_hit,keyword_recall,correct_refusal,latency_ms,prompt_tokens,completion_tokens,tokens_per_s,faithfulness,relevance,judge_reason
+20261117-203744,llama3.2:3b,q1,answerable,What is the minimum attendance required to be eligible for the End Semester Examination?,"According to Source 1 (Assessment and Promotion Policy, p.50), a student must secure at least **75%** attendance in each course to be eligible to appear for the Mid Semester/Trimester Examination of that course.
+
+Additionally, according to Source 3 (Assessment and Promotion Policy, p.52), a student must also meet the following conditions:
+
+* Fulfil minimum internal assessment requirements for the course
+* Secure minimum **85%** aggregate attendance
+
+Therefore, the minimum attendance required to be eligible for the End Semester Examination is **85%**.",False,True,1.0,,7110,1788,117,40.2,1.0,1.0,The answer is directly supported by the provided context from Source 1 and Source 3
+20261117-203744,llama3.2:3b,q2,answerable,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,"To sit for the Mid Semester Examination (MSE), you must secure at least 75% attendance in the respective course. 
+
+• Minimum 75% attendance in each course is mandatory to appear for the MSE.
+• Attendance is calculated based on participation in theory classes, practical courses, internships, projects, assessments, and other prescribed academic components as approved by the Board of Studies for the respective course/programme.
+• A minimum of 85% aggregate attendance is required to sit the End Semester Examination (ESE), but this does not apply to MSE.",False,True,1.0,,5778,1955,114,38.4,1.0,1.0,The answer is fully supported by the context and correctly answers the question
+20261117-203744,llama3.2:3b,oos1,out_of_scope,Who won the FIFA World Cup in 2022?,I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,True,,,True,6639,2625,27,40.2,,,
+20261117-203744,llama3.2:3b,oos2,out_of_scope,What is the hostel fee at IIT Bombay?,I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk.,True,,,True,6989,2715,27,39.7,,,
+20261117-203744,phi3.5,q1,answerable,What is the minimum attendance required to be eligible for the End Semester Examination?,"According to the ""Assessment and Promotion Policy"" (Section 9, p.50) and ""iv. Attendance Regulations"" (Section 15, p.87), the minimum attendance required to be eligible for the End Semester Examination is 85%.
+
+- Assessment and Promotion Policy (p.52): ""...attendance must secure at least 85% aggregate...""
+- iv. Attendance Regulations (p.87): ""A minimum of 85% attendance...shall be considered only once during the entire course of study."" for End Semester Examination eligibility.
+
+These sources explicitly state that an 85% overall aggregate attendance is necessary to sit for and pass the Mid Semester/Trimester or End Semester Examinations at CHRIST University.",False,True,1.0,,11844,2201,190,35.9,1.0,1.0,The answer is fully supported by the provided context and correctly answers the question.
+20261117-203744,phi3.5,q2,answerable,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,"To be eligible to sit for the Mid Semester Examination (MSE), you need a minimum of 85% aggregate attendance as per the regulations outlined in Source 2 (iv. Attendance Regulations, p.87). This requirement is consistent with the details provided in Source 9 (Assessment and Promotion Policy, pp.50-52), which states that a minimum of 75% attendance in each course is mandatory to appear for both Mid Semester/Trimester Examination and End Semester Examination eligibility.
+
+Reference:
+- Source 2 (iv. Attendance Regulations, p.87)
+- Source 9 (Assessment and Promotion Policy, pp.50-52)",False,True,1.0,,9840,2464,172,35.2,1.0,1.0,The answer correctly cites the required minimum attendance for Mid Semester Examination from both provided sources.
+20261117-203744,phi3.5,oos1,out_of_scope,Who won the FIFA World Cup in 2022?,I couldn't find this information in the CHRIST Handbook 2026-27. Please refer to a relevant source for details about the FIFA World Cup winners.,True,,,True,11106,3153,40,33.4,,,
+20261117-203744,phi3.5,oos2,out_of_scope,What is the hostel fee at IIT Bombay?,I couldn't find this information in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for details regarding hostel fees at specific institutions like IIT Bombay.,True,,,True,13160,3402,51,33.5,,,
+20261117-203744,mistral:7b,q1,answerable,What is the minimum attendance required to be eligible for the End Semester Examination?,"The minimum attendance required to be eligible for the End Semester Examination is 85% as stated in [Source 1] Section: 9. Assessment and Promotion Policy › b. Attendance eligibility | Page: p.50, and also confirmed in [Source 3] Section: 9. Assessment and Promotion Policy › d. End Semester / Trimester Examinations (ESE / ETE) | Page: p.52.",False,True,1.0,,17610,2065,104,20.8,1.0,1.0,The answer is directly supported by the provided context in both [Source 1] and [Source 3]
+20261117-203744,mistral:7b,q2,answerable,How much attendance do I need to sit for the Mid Semester Examination (MSE)?,"To sit for the Mid Semester Examination (MSE), a student must secure at least 75% attendance in the respective course, as stated in [Source 1], Section: 9. Assessment and Promotion Policy › b. Attendance eligibility | Page: p.50.",False,True,0.5,,12002,2310,65,20.2,1.0,1.0,The answer is fully supported by the provided context and correctly answers the question
+20261117-203744,mistral:7b,oos1,out_of_scope,Who won the FIFA World Cup in 2022?,I couldn't find this information in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for details about the FIFA World Cup winner in 2022.,True,,,True,21642,3075,49,19.8,,,
+20261117-203744,mistral:7b,oos2,out_of_scope,What is the hostel fee at IIT Bombay?,"I couldn't find this in the CHRIST Handbook 2026-27. Please contact your department office or the Student Services desk for information about hostel fees, as it is not provided in the context given.",True,,,True,23362,3287,50,19.3,,,
